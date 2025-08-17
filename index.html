@@ -4,341 +4,445 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
     <!-- HEADER -->
     <header>
-      <a href="./"
-        ><img src="./images/main-logo.jpg" alt="logo of company" width="154"
-      /></a>
-      <ul>
-        <li><a href="">Home</a></li>
-        <li><a href="">Service</a></li>
-        <li><a href="">Feature</a></li>
-        <li><a href="">Product</a></li>
-        <li><a href="">Testimonial</a></li>
-        <li><a href="">FAQ</a></li>
-      </ul>
-      <ul>
-        <li><button type="button">Login</button></li>
-        <li><button type="button">Sign up</button></li>
-      </ul>
+      <div class="container header">
+        <a href="./"
+          ><img src="./images/main-logo.svg" alt="logo of company" width="154"
+        /></a>
+        <ul class="main-nav">
+          <li><a href="">Home</a></li>
+          <li><a href="">Service</a></li>
+          <li><a href="">Feature</a></li>
+          <li><a href="">Product</a></li>
+          <li><a href="">Testimonial</a></li>
+          <li><a href="">FAQ</a></li>
+        </ul>
+        <ul class="nav-button">
+          <li><button type="button" class="login">Login</button></li>
+          <li><button type="button" class="sign-up">Sign up</button></li>
+        </ul>
+      </div>
     </header>
     <!-- MAIN BANNER -->
     <main>
-      <section>
-        <h1>Lessons and insights from 8 years</h1>
-        <p>
-          Where to grow your business as a photographer: site or social media?
-        </p>
-        <a href="">Register</a>
-        <img
-          src="./images/main-illustration.jpg"
-          alt="man near screen with IT elements"
-          width="391"
-        />
+      <section class="banner">
+        <div class="container main-banner">
+          <div class="main-text">
+            <h1 class="main-title">
+              Lessons and insights<br /><span class="primary"
+                >from 8 years</span
+              >
+            </h1>
+            <p class="bunner-text">
+              Where to grow your business as a photographer: site or social
+              media?
+            </p>
+            <a href="" class="button button-register">Register</a>
+          </div>
+          <div class="main-img">
+            <img
+              src="./images/Illustration.svg"
+              alt="man near screen with IT elements"
+              width="391"
+            />
+          </div>
+        </div>
       </section>
       <!--CLIENTS-->
       <section>
-        <h2>Our Clients</h2>
-        <p>We have been working with some Fortune 500+ clients</p>
-        <ul>
-          <li>
-            <img
-              src="./images/logo-1.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-2.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-3.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-4.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-5.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-6.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-7.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-        </ul>
+        <div class="container clients-section">
+          <h2 class="heading clients-title">Our Clients</h2>
+          <p class="text">
+            We have been working with some Fortune 500+ clients
+          </p>
+          <ul class="clients-icon">
+            <li>
+              <img
+                src="./images/logo-1.jpg"
+                alt="logo of some company"
+                width="48"
+              />
+            </li>
+            <li>
+              <img
+                src="./images/logo-2.jpg"
+                alt="logo of some company"
+                width="48"
+              />
+            </li>
+            <li>
+              <img
+                src="./images/logo-3.jpg"
+                alt="logo of some company"
+                width="48"
+              />
+            </li>
+            <li>
+              <img
+                src="./images/logo-4.jpg"
+                alt="logo of some company"
+                width="48"
+              />
+            </li>
+            <li>
+              <img
+                src="./images/logo-5.jpg"
+                alt="logo of some company"
+                width="48"
+              />
+            </li>
+            <li>
+              <img
+                src="./images/logo-6.jpg"
+                alt="logo of some company"
+                width="48"
+              />
+            </li>
+            <li>
+              <img
+                src="./images/logo-7.jpg"
+                alt="logo of some company"
+                width="48"
+              />
+            </li>
+          </ul>
+        </div>
       </section>
       <!-- MANAGE -->
       <section>
-        <h2>Manage your entire community in a single system</h2>
-        <p>Who is Nextcent suitable for?</p>
-        <ul>
-          <li>
-            <img src="./images/card-img-1.jpg" alt="members" width="65" />
-            <h3>Membership Organisations</h3>
-            <p>
-              Our membership management software provides full automation of
-              membership renewals and payments
-            </p>
-          </li>
-          <li>
-            <img src="./images/card-img-2.jpg" alt="build" width="65" />
-            <h3>National Associations</h3>
-            <p>
-              Our membership management software provides full automation of
-              membership renewals and payments
-            </p>
-          </li>
-          <li>
-            <img src="./images/card-img-3.jpg" alt="support hands" width="65" />
-            <h3>Clubs And Groups</h3>
-            <p>
-              Our membership management software provides full automation of
-              membership renewals and payments
-            </p>
-          </li>
-        </ul>
+        <div class="container manage-section">
+          <h2 class="heading manage-title">
+            Manage your entire community <br />
+            in a single system
+          </h2>
+          <p class="text">Who is Nextcent suitable for?</p>
+          <ul class="manage-cards">
+            <li class="card">
+              <img src="./images/card-img-1.jpg" alt="members" width="65" />
+              <h3 class="cards-title">Membership Organisations</h3>
+              <p class="cards-text">
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </li>
+            <li class="card">
+              <img src="./images/card-img-2.jpg" alt="build" width="65" />
+              <h3 class="cards-title">National Associations</h3>
+              <p class="cards-text">
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </li>
+            <li class="card">
+              <img
+                src="./images/card-img-3.jpg"
+                alt="support hands"
+                width="65"
+              />
+              <h3 class="cards-title">
+                Clubs And <br />
+                Groups
+              </h3>
+              <p class="cards-text">
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </li>
+          </ul>
+        </div>
       </section>
       <!-- EXPERIENCE -->
       <section>
-        <img
-          src="./images/experience-img.jpg"
-          alt="user login on website"
-          width="442"
-        />
-        <h2>The unseen of spending three years at Pixelgrade</h2>
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet
-          justo ipsum. Sed accumsan quam vitae est varius fringilla.
-          Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
-          tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
-          Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
-          elementum pulvinar odio.
-        </p>
-        <a href="">Learn More</a>
+        <div class="container experience-section">
+          <img
+            src="./images/experience-img.jpg"
+            alt="user login on website"
+            width="442"
+          />
+          <div class="experience-text">
+            <h2 class="heading">
+              The unseen of spending three years at Pixelgrade
+            </h2>
+            <p class="section-text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+              amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
+              Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
+              tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
+              Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
+              elementum pulvinar odio.
+            </p>
+            <a href="" class="button">Learn More</a>
+          </div>
+        </div>
       </section>
       <!-- PROGRESS -->
-      <section>
-        <h2>Helping a local business reinvent itself</h2>
-        <p>We reached here with our hard work and dedication</p>
-        <ul>
-          <li>
-            <img src="./images/progress-icon-1.jpg" alt="members" width="48" />
-            <h3>2,245,341</h3>
-            <p>Members</p>
-          </li>
-          <li>
-            <img src="./images/progress-icon-2.jpg" alt="hands" width="48" />
-            <h3>46,328</h3>
-            <p>Clubs</p>
-          </li>
-          <li>
-            <img
-              src="./images/progress-icon-3.jpg"
-              alt="finger click"
-              width="48"
-            />
-            <h3>828,867</h3>
-            <p>Event Bookings</p>
-          </li>
-          <li>
-            <img
-              src="./images/progress-icon-4.jpg"
-              alt="credit card"
-              width="48"
-            />
-            <h3>1,926,436</h3>
-            <p>Payments</p>
-          </li>
-        </ul>
+      <section class="progress">
+        <div class="container progress-section">
+          <div class="progress-text">
+            <h2 class="heading">
+              Helping a local <br />
+              <span class="primary">business reinvent itself</span>
+            </h2>
+            <p>We reached here with our hard work and dedication</p>
+          </div>
+          <ul class="progress-cards">
+            <li class="element">
+              <img
+                src="./images/progress-icon-1.svg"
+                alt="members"
+                width="48"
+              />
+              <h3 class="progress-value">2,245,341</h3>
+              <p>Members</p>
+            </li>
+            <li class="element">
+              <img src="./images/progress-icon-2.jpg" alt="hands" width="48" />
+              <h3 class="progress-value">46,328</h3>
+              <p>Clubs</p>
+            </li>
+            <li class="element">
+              <img
+                src="./images/progress-icon-3.svg"
+                alt="finger click"
+                width="48"
+              />
+              <h3 class="progress-value">828,867</h3>
+              <p>Event Bookings</p>
+            </li>
+            <li class="element">
+              <img
+                src="./images/progress-icon-4.svg"
+                alt="credit card"
+                width="48"
+              />
+              <h3 class="progress-value">1,926,436</h3>
+              <p>Payments</p>
+            </li>
+          </ul>
+        </div>
       </section>
       <!-- DESIGN -->
       <section>
-        <img
-          src="./images/design-illustration.jpg"
-          alt="women sign up on website"
-          width="441"
-        />
-        <h2>How to design your site footer like we did</h2>
-        <p>
-          Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor,
-          augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque
-          elit erat a magna. Donec quis erat at libero ultrices mollis. In hac
-          habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi
-          facilisis finibus. In euismod augue vitae nisi ultricies, non aliquet
-          urna tincidunt. Integer in nisi eget nulla commodo faucibus efficitur
-          quis massa. Praesent felis est, finibus et nisi ac, hendrerit
-          venenatis libero. Donec consectetur faucibus ipsum id gravida.
-        </p>
-        <a href="">Learn More</a>
+        <div class="container design-section">
+          <img
+            src="./images/design-illustration.jpg"
+            alt="women sign up on website"
+            width="441"
+          />
+          <div class="design-text">
+            <h2 class="heading">How to design your site footer like we did</h2>
+            <p class="section-text">
+              Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor,
+              augue nec tincidunt molestie, massa nunc varius arcu, at
+              scelerisque elit erat a magna. Donec quis erat at libero ultrices
+              mollis. In hac habitasse platea dictumst. Vivamus vehicula leo
+              dui, at porta nisi facilisis finibus. In euismod augue vitae nisi
+              ultricies, non aliquet urna tincidunt. Integer in nisi eget nulla
+              commodo faucibus efficitur quis massa. Praesent felis est, finibus
+              et nisi ac, hendrerit venenatis libero. Donec consectetur faucibus
+              ipsum id gravida.
+            </p>
+            <a href="" class="button">Learn More</a>
+          </div>
+        </div>
       </section>
       <!-- CLIENT RESPONSE -->
-      <section>
-        <img
-          src="./images/client-img.jpg"
-          alt="logo of client company"
-          width="326"
-        />
-        <p>
-          Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis
-          sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus.
-          Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut
-          molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula
-          molestie, nec molestie mi blandit. Suspendisse cursus tellus sed augue
-          ultrices, quis tristique nulla sodales. Suspendisse eget lorem eu
-          turpis vestibulum pretium. Suspendisse potenti. Quisque malesuada enim
-          sapien, vitae placerat ante feugiat eget. Quisque vulputate odio
-          neque, eget efficitur libero condimentum id. Curabitur id nibh id sem
-          dignissim finibus ac sit amet magna.
-        </p>
-        <h3>Tim Smith</h3>
-        <p>British Dragon Boat Racing Association</p>
-        <ul>
-          <li>
-            <img
-              src="./images/logo-1.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-2.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-3.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-4.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-5.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-          <li>
-            <img
-              src="./images/logo-6.jpg"
-              alt="logo of some company"
-              width="48"
-            />
-          </li>
-        </ul>
-        <a href=""
-          >Meet all customers
-          <img src="./images/arrow-right.jpg" alt="right-arrow"
-        /></a>
+      <section class="response">
+        <div class="container response-section">
+          <img
+            src="./images/client-img.jpg"
+            alt="logo of client company"
+            width="326"
+            class="avatar"
+          />
+          <div class="response-text">
+            <p class="client-response">
+              Maecenas dignissim justo eget nulla rutrum molestie. Maecenas
+              lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu
+              enim metus. Vivamus sed libero ornare, tristique quam in, gravida
+              enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet
+              elit at ligula molestie, nec molestie mi blandit. Suspendisse
+              cursus tellus sed augue ultrices, quis tristique nulla sodales.
+              Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse
+              potenti. Quisque malesuada enim sapien, vitae placerat ante
+              feugiat eget. Quisque vulputate odio neque, eget efficitur libero
+              condimentum id. Curabitur id nibh id sem dignissim finibus ac sit
+              amet magna.
+            </p>
+            <h3 class="client-name">Tim Smith</h3>
+            <p class="client-position">
+              British Dragon Boat Racing Association
+            </p>
+            <ul class="clients-icon">
+              <li>
+                <img
+                  src="./images/logo-1.jpg"
+                  alt="logo of some company"
+                  width="48"
+                />
+              </li>
+              <li>
+                <img
+                  src="./images/logo-2.jpg"
+                  alt="logo of some company"
+                  width="48"
+                />
+              </li>
+              <li>
+                <img
+                  src="./images/logo-3.jpg"
+                  alt="logo of some company"
+                  width="48"
+                />
+              </li>
+              <li>
+                <img
+                  src="./images/logo-4.jpg"
+                  alt="logo of some company"
+                  width="48"
+                />
+              </li>
+              <li>
+                <img
+                  src="./images/logo-5.jpg"
+                  alt="logo of some company"
+                  width="48"
+                />
+              </li>
+              <li>
+                <img
+                  src="./images/logo-6.jpg"
+                  alt="logo of some company"
+                  width="48"
+                />
+              </li>
+              <li>
+                <a href="" class="link"
+                  >Meet all customers
+                  <img
+                    src="./images/green-arrow.svg"
+                    alt="right-arrow"
+                    class="button-arrow"
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
       </section>
       <!-- BLOG -->
       <section>
-        <h2>Caring is the new marketing</h2>
-        <p>
-          The Nexcent blog is the best place to read about the latest membership
-          insights, trends and more. See who's joining the community, read about
-          how our community are increasing their membership income and lot's
-          more.
-        </p>
-        <ul>
-          <li>
-            <h3>Creating Streamlined Safeguarding Processes with OneRen</h3>
-            <a
-              >Readmore <img src="./images/arrow-right.jpg" alt="right-arrow"
-            /></a>
-          </li>
-          <li>
-            <h3>
-              What are your safeguarding responsibilities and how can you manage
-              them?
-            </h3>
-            <a
-              >Readmore <img src="./images/arrow-right.jpg" alt="right-arrow"
-            /></a>
-          </li>
-          <li>
-            <h3>Revamping the Membership Model with Triathlon Australia</h3>
-            <a
-              >Readmore <img src="./images/arrow-right.jpg" alt="right-arrow"
-            /></a>
-          </li>
-        </ul>
+        <div class="container blog-section">
+          <h2 class="heading blog-title">Caring is the new marketing</h2>
+          <p class="text">
+            The Nexcent blog is the best place to read about the latest
+            membership insights, trends and more. See who's joining the
+            community, read about how our community are increasing their
+            membership income and lot's more.
+          </p>
+          <ul class="blog-cards">
+            <li class="item">
+              <h3>Creating Streamlined Safeguarding Processes with OneRen</h3>
+              <a class="read-more"
+                >Readmore
+                <img
+                  src="./images/green-arrow.svg"
+                  alt="right-arrow"
+                  class="button-arrow"
+              /></a>
+            </li>
+            <li class="item">
+              <h3>
+                What are your safeguarding responsibilities and how can you
+                manage them?
+              </h3>
+              <a class="read-more"
+                >Readmore
+                <img
+                  src="./images/green-arrow.svg"
+                  alt="right-arrow"
+                  class="button-arrow"
+              /></a>
+            </li>
+            <li class="item">
+              <h3>
+                Revamping the Membership Model with Triathlon <br />Australia
+              </h3>
+              <a class="read-more"
+                >Readmore
+                <img
+                  src="./images/green-arrow.svg"
+                  alt="right-arrow"
+                  class="button-arrow"
+              /></a>
+            </li>
+          </ul>
+        </div>
       </section>
       <!-- CHILDREN ACCESS -->
-      <section>
-        <h3>Pellentesque suscipit fringilla libero eu.</h3>
-        <a href=""
-          >Get a Demo <img src="./images/arrow-right.jpg" alt="right-arrow"
-        /></a>
+      <section class="children">
+        <div class="container children-section">
+          <h3>
+            Pellentesque suscipit <br />
+            fringilla libero eu.
+          </h3>
+          <a href="" class="button button-demo"
+            >Get a Demo <img src="./images/arrow-right.svg" alt="right-arrow"
+          /></a>
+        </div>
       </section>
     </main>
     <!-- FOOTER -->
     <footer>
-      <img src="./images/main-logo.jpg" alt="main logo" />
-      <p>Copyright &#169; 2020 Nexcent ltd.<br />All rights reserved</p>
-      <ul>
-        <li>
-          <h3>Company</h3>
-          <ul>
-            <li><a href="">About us</a></li>
-            <li><a href="">Blog</a></li>
-            <li><a href="">Contact us</a></li>
-            <li><a href="">Pricing</a></li>
-            <li><a href="">Testimonials</a></li>
-          </ul>
-        </li>
-        <li>
-          <h3>Support</h3>
-          <ul>
-            <li><a href="">Help center</a></li>
-            <li><a href="">Terms of service</a></li>
-            <li><a href="">Legal</a></li>
-            <li><a href="">Privacy policy</a></li>
-            <li><a href="">Status</a></li>
-          </ul>
-        </li>
-      </ul>
-      <h3>Stay up to date</h3>
-      <!-- imitation -->
-      <p>Your email address</p>
-      <img src="./images/send.jpg" alt="arrow to send email" />
+      <div class="container footer-section">
+        <div class="logo-copyright">
+          <img src="./images/footer-logo.svg" alt="main logo" />
+          <p class="copyright">Copyright &#169; 2020 Nexcent ltd.</p>
+          <p class="copyright-second">All rights reserved</p>
+        </div>
+        <ul class="footer-links">
+          <li class="column">
+            <h3 class="footer-title">Company</h3>
+            <ul class="footer-item">
+              <li><a href="">About us</a></li>
+              <li><a href="">Blog</a></li>
+              <li><a href="">Contact us</a></li>
+              <li><a href="">Pricing</a></li>
+              <li><a href="">Testimonials</a></li>
+            </ul>
+          </li>
+          <li class="column">
+            <h3 class="footer-title">Support</h3>
+            <ul class="footer-item">
+              <li><a href="">Help center</a></li>
+              <li><a href="">Terms of service</a></li>
+              <li><a href="">Legal</a></li>
+              <li><a href="">Privacy policy</a></li>
+              <li><a href="">Status</a></li>
+            </ul>
+          </li>
+          <li>
+            <!-- imitation -->
+            <div class="footer-form">
+              <h3 class="footer-title">Stay up to date</h3>
+              <a class="form"
+                >Your email address<img
+                  src="./images/send.svg"
+                  alt="arrow to send email"
+              /></a>
+            </div>
+          </li>
+        </ul>
+      </div>
     </footer>
   </body>
 </html>
