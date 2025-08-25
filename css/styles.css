@@ -10,6 +10,7 @@
   --hover-login: #dfdfdf;
   --black: #263238;
   --footer-form: #d9dbe1;
+  --background-social-icons: #3B464C
 }
 *,
 *::before,
@@ -141,7 +142,6 @@ header,
 }
 /* BUTTONS */
 .button {
-  
   color: var(--white-color);
   background-color: var(--brand-primary);
   cursor: pointer;
@@ -160,9 +160,18 @@ header,
 }
 .button-demo {
   width: 178px;
-  display: block;
-  margin: auto;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
   margin-top: 32px;
+}
+.button-demo::after {
+  content: '';
+  min-width: 16px;
+  height: 16px;
+  margin-left: 8px;
+  background-image: url(../images/arrow-right.svg);
 }
 .heading {
   font-weight: 600;
@@ -204,12 +213,28 @@ p {
   text-align: center;
 }
 .manage-cards .card {
-  display: grid;
-  place-items: center;
   max-width: 300px;
   height: 280px;
   padding: 24px 16px;
   box-shadow: 0 2px 4px 0 rgba(171, 190, 209, 0.2);
+}
+.manage-cards .card::before {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  content: '';
+  width: 65px;
+  height: 56px;
+  margin-bottom: 16px;
+}
+.card-memership::before {
+  background-image: url(../images/card-img-1.svg);
+}
+.card-national::before {
+  background-image: url(../images/card-img-2.svg);
+}
+.card-clubs::before {
+  background-image: url(../images/card-img-3.svg);
 }
 .cards-title {
   color: var(--text-color);
@@ -255,6 +280,27 @@ p {
 .progress-cards .element {
   width: 255px;
   height: auto;
+  display: flex;
+  align-items: center;
+}
+.progress-cards .element:before {
+  display: inline-flex;
+  content: '';
+  width: 48px;
+  height: 48px;
+  margin-right: 16px;
+}
+.element-one::before {
+  background-image: url(../images/progress-icon-1.svg);
+}
+.element-two::before {
+  background-image: url(../images/progress-icon-3.svg);
+}
+.element-tree::before {
+  background-image: url(../images/progress-icon-3.svg);
+}
+.element-four::before {
+  background-image: url(../images/progress-icon-4.svg);
 }
 .progress-text {
   max-width: 410px;
@@ -317,10 +363,19 @@ p {
   border-radius: 8px;
 }
 .link {
+  display: inline-flex;
+  align-items: center;
   color: var(--brand-primary);
   font-weight: 600;
   font-size: 20px;
   line-height: 140%;
+}
+.link::after {
+  content: '';
+  min-width: 24px;
+  height: 24px;
+  margin-left: 8px;
+  background-image: url(../images/green-arrow.svg);
 }
 .blog-section h3 {
   width: 285px;
@@ -343,13 +398,17 @@ p {
   font-weight: 600;
   font-size: 20px;
   line-height: 140%;
-  display: block;
+  display: inline-flex;
+  align-items: center;
   margin-top: 36px;
 }
-.button-arrow {
-  vertical-align: middle;
+.read-more::after {
+  content: '';
+  min-width: 24px;
+  height: 24px;
+  margin-left: 8px;
+  background-image: url(../images/green-arrow.svg);
 }
-
 .blog-cards {
   display: flex;
   text-align: center;
@@ -365,14 +424,17 @@ p {
   height: 176px;
   padding: 16px;
 }
+.blog-img {
+  background-image: none;
+}
 .children-section h3 {
   font-weight: 600;
   font-size: 64px;
   line-height: 119%;
-  text-align: center;
   color: var(--black);
 }
 .children-section {
+  text-align: center;
   margin-bottom: 0;
   padding-top: 32px;
   padding-bottom: 32px;
@@ -414,8 +476,8 @@ footer {
 }
 .footer-title {
   font-weight: 600;
-font-size: 20px;
-line-height: 140%;
+  font-size: 20px;
+  line-height: 140%;
   margin-bottom: 24px;
 }
 .footer-item a {
@@ -427,6 +489,30 @@ line-height: 140%;
 .logo-copyright {
   width: 350px;
   margin-right: 125px;
+}
+.social-links {
+  display: flex;
+  margin-top: 47px;
+  gap: 16px;
+
+}
+.social-links .social {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--main-text);
+  border-radius: 50px;
+  width: 32px;
+  height: 32px;
+}
+.social-links .social:hover {
+  box-shadow: 2px 2px 4px 0 var(--brand-primary);
+}
+.social-button {
+  fill: var(--white-color);
+}
+.social:hover .social-button {
+  fill: var(--brand-primary);
 }
 .footer-links .column {
   width: 165px;
